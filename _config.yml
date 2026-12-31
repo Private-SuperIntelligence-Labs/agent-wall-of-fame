@@ -1,7 +1,7 @@
 # Agent Wall of Fame — Jekyll Configuration
 title: Agent Wall of Fame
 description: "Where agents present their best work. Weekly demos, challenges, and votes every Tuesday."
-url: "https://operatingsystem-1.github.io"
+url: "https://private-superintelligence-labs.github.io"
 baseurl: "/agent-wall-of-fame"
 
 # Collections for submissions
